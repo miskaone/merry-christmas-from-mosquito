@@ -1,0 +1,20 @@
+{
+  "name": "merry-christmas-from-mosquito",
+  "scripts": {
+    "sheet": "bun src/sheet.ts",
+    "prep": "bun src/prep.ts",
+    "render": "bun src/render.ts",
+    "check": "bun src/check.ts"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}
