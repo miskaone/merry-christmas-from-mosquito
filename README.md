@@ -2,9 +2,12 @@
 
 A cartoon music video about a Power Platform admin on Christmas Eve, starring Mosquito: an actual mosquito in a red hoodie, a Santa hat and a gold "M" chain.
 
-[![Mosquito on stage with Santa, Mrs. Claus, Frosty and a mosquito choir](docs/poster.jpg)](https://github.com/miskaone/merry-christmas-from-mosquito/releases/latest)
+[![Mosquito on stage with Santa, Mrs. Claus, Frosty and a mosquito choir](docs/poster.jpg)](video/merry-christmas-from-mosquito-720p.mp4)
 
-**[Watch or download it from the latest release](https://github.com/miskaone/merry-christmas-from-mosquito/releases/latest)** (4:58, with sound). There is a 1080p file and a smaller 720p one for sharing. Lyrics include a "damn" and a "hell".
+**The video (4:58, with sound):**
+
+- [720p, 51 MB](video/merry-christmas-from-mosquito-720p.mp4), in this repo under `video/`
+- [1080p, 287 MB](https://github.com/miskaone/merry-christmas-from-mosquito/releases/download/v1.0/merry-christmas-from-mosquito-1080p.mp4), direct download from the [release page](https://github.com/miskaone/merry-christmas-from-mosquito/releases/latest) because it is over GitHub's file size limit
 
 ![Six scenes from the video](docs/scenes.jpg)
 

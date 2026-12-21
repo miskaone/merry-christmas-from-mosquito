@@ -41,3 +41,4 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 *.mp3
 sheet*.png
 final.png
+!video/*.mp4
